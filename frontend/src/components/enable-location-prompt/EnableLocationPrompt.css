@@ -1,0 +1,28 @@
+
+.enable-location-prompt {
+        position: fixed;
+        bottom: 24px;
+        left: 24px;
+        display: flex;
+        flex-direction: column;
+        gap: 8px;
+
+        max-width: 250px;
+        padding: 1rem;
+
+        border-radius: 8px;
+        background-color: #ffffff;
+        border: 1px solid #d5d5d5;
+        box-shadow: 1px 1px 8px rgb(112, 112, 112);
+}
+
+.enable-location-prompt__title {
+        color: rgb(0, 0, 255);
+        font-weight: 900;
+        font-size: 1rem;
+}
+
+.enable-location-prompt__guide {
+        font-size: 0.875rem;
+        line-height: 1.5;
+}
